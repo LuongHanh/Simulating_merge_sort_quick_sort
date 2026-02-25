@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin-top: 0 !important;
+}
+
+h2 {
+    margin-top: 10px !important;
+}
+
+.inputData{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.inputblock {
+    width: 40%;
+}
+
+.randomData{
+    width: 30%;
+    padding-bottom: 5px;
+    border-bottom: 2px solid black;
+}
+
+.typeSort{
+    width: 19%;
+}
+
+.inputblock label {
+    text-align: center;
+    display: block;
+}
+
+/* ===== KHU VỰC BIỂU ĐỒ ===== */
+.visualization {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 280px;   /* cố định chiều cao */
+    border: 2px solid blue;
+    padding: 5px;
+    position: relative;
+}
+
+.bar {
+    width: 22px;
+    margin: 0 3px;
+    background: white;
+    border: 1px solid #000;
+    position: relative;
+    transition:
+        transform 0.4s ease,
+        background-color 0.3s ease;
+}
+
+/* số trên đầu cột */
+.bar-value {
+    position: absolute;
+    top: -18px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* màu trạng thái */
+.bar.white { background: white; }
+.bar.active { background: yellow; }
+.bar.current { background: purple; }
+.bar.sorted { background: green; }
+.bar.pivot { background: red; }
+
+input[type="text"] {
+    text-align: center;
+}
+
+.decription p .blocki {
+    font-size: 14px;
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    border: 1px solid black;
+    margin-right: 5px;
+}
+
+/* ===== LAYOUT ===== */
+.visualization-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.mergeSort, .quickSort {
+    width: 40%;
+}
+
+.mergeSort .visualization,
+.quickSort .visualization {
+    border: 2px solid blue;
+    height: 300px;
+}
+
+.mergeSort button {
+    margin: 10px auto 10px 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.quickSort button {
+    margin: 10px auto 10px 10%;
+    //transform: translateX(-50%);
+    text-align: center;
+}
+
+.quickSort .header {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 15px;
+}
+
+.middle {
+    width: 20%;
+    text-align: center;
+}
+
+.middle button {
+    margin: 15px 0px;
+}
+
+.quickSort div select.pivot {
+    width: 60px;
+    margin-left: 10px;
+    text-align: center;
+}
